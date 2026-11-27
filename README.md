@@ -63,8 +63,8 @@ deve comunque essere manuale.
 Modifica `android/release.properties`:
 
 ```properties
-versionCode=3
-versionName=1.1.1
+versionCode=4
+versionName=1.1.2
 githubRepository=ZenPluS/HomeHubWidget
 ```
 
@@ -76,8 +76,8 @@ githubRepository=ZenPluS/HomeHubWidget
 Dopo aver committato e inviato i sorgenti:
 
 ```powershell
-git tag v1.1.1
-git push origin v1.1.1
+git tag v1.1.2
+git push origin v1.1.2
 ```
 
 Il workflow esegue test e lint, crea e verifica l'APK firmato, prepara una release
@@ -112,7 +112,8 @@ Le note visibili nell'app provengono dal testo della release GitHub.
 
 ### Build locale
 
-Servono JDK 17+ e Android SDK 36; imposta `JAVA_HOME` e `ANDROID_HOME` oppure
+Servono JDK 21 (richiesto dai test Robolectric su Android 16) e Android SDK 36;
+imposta `JAVA_HOME` e `ANDROID_HOME` oppure
 `android/local.properties` per l'SDK. Per una build di sviluppo:
 
 ```powershell
