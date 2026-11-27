@@ -63,8 +63,8 @@ deve comunque essere manuale.
 Modifica `android/release.properties`:
 
 ```properties
-versionCode=2
-versionName=1.1.0
+versionCode=3
+versionName=1.1.1
 githubRepository=ZenPluS/HomeHubWidget
 ```
 
@@ -76,8 +76,8 @@ githubRepository=ZenPluS/HomeHubWidget
 Dopo aver committato e inviato i sorgenti:
 
 ```powershell
-git tag v1.1.0
-git push origin v1.1.0
+git tag v1.1.1
+git push origin v1.1.1
 ```
 
 Il workflow esegue test e lint, crea e verifica l'APK firmato, prepara una release
