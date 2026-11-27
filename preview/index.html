@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HomeHubWidget · Anteprima</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wdth,wght,ROND@6..144,25..151,1..1000,0..100&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="page-header">
+    <span class="msr fill page-logo">widgets</span>
+    <div>
+      <h1>HomeHubWidget <span class="badge">anteprima</span></h1>
+      <p>Pixel 10 Pro XL · Android 17 · Material You</p>
+    </div>
+  </header>
+
+  <main class="stage">
+    <section class="device-col">
+      <div class="device-label"><span class="msr">home</span>Schermata Home</div>
+      <div class="phone-wrap">
+        <div class="phone" id="homePhone">
+          <div class="screen home" id="homeScreen">
+            <div class="wall" id="wall"></div>
+            <div class="statusbar light" data-statusbar></div>
+            <div class="punch"></div>
+            <div class="glance" id="glance"></div>
+            <div class="workspace" id="workspace">
+              <div class="cells" id="cells"></div>
+              <div class="widget-host" id="widgetHost">
+                <div class="widget" id="widget"></div>
+                <div class="frame">
+                  <span class="handle n" data-edge="n"></span>
+                  <span class="handle e" data-edge="e"></span>
+                  <span class="handle s" data-edge="s"></span>
+                  <span class="handle w" data-edge="w"></span>
+                </div>
+              </div>
+            </div>
+            <div class="dock">
+              <span class="app-icon"><span class="msr fill">call</span></span>
+              <span class="app-icon"><span class="msr fill">chat</span></span>
+              <span class="app-icon"><span class="msr fill">public</span></span>
+              <span class="app-icon"><span class="msr fill">photo_camera</span></span>
+            </div>
+            <div class="searchbar">
+              <span class="msr">search</span>
+              <span class="grow"></span>
+              <span class="msr">mic</span>
+              <span class="msr">lens</span>
+            </div>
+            <div class="navpill"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="device-col">
+      <div class="device-label"><span class="msr">settings</span>App HomeHubWidget</div>
+      <div class="phone-wrap">
+        <div class="phone" id="appPhone">
+          <div class="screen app" id="appScreen"></div>
+        </div>
+      </div>
+    </section>
+
+    <aside class="tools" id="tools"></aside>
+  </main>
+
+  <div class="toast" id="toast"></div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

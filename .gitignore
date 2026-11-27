@@ -1,0 +1,13 @@
+.gradle/
+.kotlin/
+**/build/
+android/local.properties
+dist/
+*.jks
+*.keystore
+keystore.properties
+.env
+.env.*
+!.env.example
+.idea/
+*.iml

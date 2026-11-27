@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">HomeHubWidget</string>
+    <string name="widget_name">HomeHub</string>
+    <string name="widget_description">Weather, calendar and next alarm in one Material You widget</string>
+
+    <!-- Widget -->
+    <string name="loading_weather">Loading weather…</string>
+    <string name="weather_no_location">Set a location to see the weather</string>
+    <string name="weather_error">Weather unavailable · tap to retry</string>
+    <string name="updated_at">Updated %1$s</string>
+    <string name="max">H</string>
+    <string name="min">L</string>
+    <string name="feels_like">Feels like</string>
+    <string name="now">Now</string>
+    <string name="today">Today</string>
+    <string name="tomorrow">Tomorrow</string>
+    <string name="next_hours">Next hours</string>
+    <string name="next_days">Next 7 days</string>
+    <string name="details">Weather details</string>
+    <string name="rain">Rain</string>
+    <string name="rain_sub">Today up to %1$d%%</string>
+    <string name="humidity">Humidity</string>
+    <string name="wind">Wind</string>
+    <string name="uv">UV index</string>
+    <string name="aqi">Air quality</string>
+    <string name="sunrise">Sunrise</string>
+    <string name="sunset">Sunset</string>
+    <string name="calendar">Calendar</string>
+    <string name="all_day">All day</string>
+    <string name="in_progress">Now</string>
+    <string name="ends_in">ends in %1$s</string>
+    <string name="in_time">in %1$s</string>
+    <string name="no_events">No events in the next 7 days</string>
+    <string name="cal_perm_needed">Allow calendar access to see your events</string>
+    <string name="no_title">(No title)</string>
+    <string name="alarm">Alarm</string>
+    <string name="no_alarm">No alarm set</string>
+    <string name="no_alarm_sub">Tap to set one</string>
+    <string name="dur_minutes">%1$d min</string>
+    <string name="dur_hours">%1$d h</string>
+    <string name="dur_hours_minutes">%1$d h %2$d min</string>
+    <plurals name="dur_days">
+        <item quantity="one">%d day</item>
+        <item quantity="other">%d days</item>
+    </plurals>
+    <string-array name="uv_levels">
+        <item>Low</item>
+        <item>Moderate</item>
+        <item>High</item>
+        <item>Very high</item>
+        <item>Extreme</item>
+    </string-array>
+    <string-array name="aqi_levels">
+        <item>Good</item>
+        <item>Fair</item>
+        <item>Moderate</item>
+        <item>Poor</item>
+        <item>Very poor</item>
+        <item>Extremely poor</item>
+    </string-array>
+    <string-array name="compass">
+        <item>N</item>
+        <item>NE</item>
+        <item>E</item>
+        <item>SE</item>
+        <item>S</item>
+        <item>SW</item>
+        <item>W</item>
+        <item>NW</item>
+    </string-array>
+
+    <!-- Weather conditions (WMO codes) -->
+    <string name="cond_0_day">Sunny</string>
+    <string name="cond_0_night">Clear</string>
+    <string name="cond_1_day">Mostly sunny</string>
+    <string name="cond_1_night">Mostly clear</string>
+    <string name="cond_2">Partly cloudy</string>
+    <string name="cond_3">Cloudy</string>
+    <string name="cond_45">Fog</string>
+    <string name="cond_48">Rime fog</string>
+    <string name="cond_51">Light drizzle</string>
+    <string name="cond_53">Drizzle</string>
+    <string name="cond_55">Heavy drizzle</string>
+    <string name="cond_56">Freezing drizzle</string>
+    <string name="cond_57">Heavy freezing drizzle</string>
+    <string name="cond_61">Light rain</string>
+    <string name="cond_63">Rain</string>
+    <string name="cond_65">Heavy rain</string>
+    <string name="cond_66">Freezing rain</string>
+    <string name="cond_67">Heavy freezing rain</string>
+    <string name="cond_71">Light snow</string>
+    <string name="cond_73">Snow</string>
+    <string name="cond_75">Heavy snow</string>
+    <string name="cond_77">Snow grains</string>
+    <string name="cond_80">Light showers</string>
+    <string name="cond_81">Showers</string>
+    <string name="cond_82">Violent showers</string>
+    <string name="cond_85">Snow showers</string>
+    <string name="cond_86">Heavy snow showers</string>
+    <string name="cond_95">Thunderstorm</string>
+    <string name="cond_96">Thunderstorm with hail</string>
+    <string name="cond_99">Severe thunderstorm with hail</string>
+
+    <!-- App -->
+    <string name="app_subtitle">Your Material You home screen widget</string>
+    <string name="add_widget">Add widget to Home screen</string>
+    <string name="add_widget_manual">Long-press your Home screen, open Widgets and pick HomeHub</string>
+    <string name="permissions">Permissions</string>
+    <string name="perm_location">Location</string>
+    <string name="perm_location_sub">For the weather where you are</string>
+    <string name="perm_bg_location">Location while closed</string>
+    <string name="perm_bg_location_sub">Choose “Allow all the time” to keep the weather in sync as you move</string>
+    <string name="perm_calendar">Calendar</string>
+    <string name="perm_calendar_sub">To show your upcoming events</string>
+    <string name="perm_alarm">Alarms</string>
+    <string name="perm_alarm_sub">No permission needed</string>
+    <string name="granted">Granted</string>
+    <string name="allow">Allow</string>
+    <string name="open_settings">Settings</string>
+    <string name="weather">Weather</string>
+    <string name="unit">Temperature unit</string>
+    <string name="unit_sub_c">Celsius · wind in km/h</string>
+    <string name="unit_sub_f">Fahrenheit · wind in mph</string>
+    <string name="location">Location</string>
+    <string name="loc_gps">GPS</string>
+    <string name="loc_city">City</string>
+    <string name="loc_locating">Finding your location…</string>
+    <string name="loc_current">Current location: %1$s</string>
+    <string name="loc_saved">Last known location: %1$s</string>
+    <string name="loc_no_permission">Allow location access to use GPS</string>
+    <string name="loc_manual">City set to: %1$s</string>
+    <string name="loc_none">No city set</string>
+    <string name="search_city">Search a city…</string>
+    <string name="no_results">No results</string>
+    <string name="refresh">Weather refresh</string>
+    <string name="every_30">Every 30 minutes · Open-Meteo</string>
+    <string name="last_update">Last update %1$s · %2$s</string>
+    <string name="refresh_now">Refresh now</string>
+    <string name="cal_range">Range</string>
+    <string name="next_7">Next 7 days</string>
+    <string name="all_day_events">All-day events</string>
+    <string name="all_day_sub">Birthdays, holidays, time off…</string>
+    <string name="calendars">Calendars to show</string>
+    <string name="calendars_sub">All calendars on this phone</string>
+    <string name="calendars_need_perm">Allow calendar access to choose calendars</string>
+    <string name="sections">Widget sections</string>
+    <string name="sections_sub">Use the arrows to reorder</string>
+    <string name="sec_weather">Current weather</string>
+    <string name="sec_alarm">Next alarm</string>
+    <string name="sec_calendar">Calendar</string>
+    <string name="sec_hourly">Next hours</string>
+    <string name="sec_daily">Next 7 days</string>
+    <string name="sec_details">Weather details</string>
+    <string name="move_up">Move up</string>
+    <string name="move_down">Move down</string>
+    <string name="about">About</string>
+    <string name="version">Version %1$s</string>
+    <string name="credits">Weather: Open-Meteo · Icons and font: Google</string>
+    <string name="app_updates">App updates</string>
+    <string name="app_update_available">Version %1$s is available</string>
+    <string name="app_update_auto">Checks GitHub releases when you open the app.</string>
+    <string name="app_update_not_configured">GitHub updates are not configured for this build.</string>
+    <string name="app_update_check">Check for updates</string>
+    <string name="app_update_checking">Checking GitHub…</string>
+    <string name="app_update_none">No updates available.</string>
+    <string name="app_update_download">Download update</string>
+    <string name="app_update_downloading">Downloading: %1$d%%</string>
+    <string name="app_update_cancel">Cancel download</string>
+    <string name="app_update_verifying">Verifying APK…</string>
+    <string name="app_update_install">Install update</string>
+    <string name="app_update_install_help">Download the APK, then confirm installation in Android. You may need to allow installs from HomeHubWidget.</string>
+    <string name="app_update_notes">Release notes</string>
+    <string name="app_update_network_error">Unable to check or download the update. Check your connection, free space and GitHub availability, then retry.</string>
+    <string name="app_update_invalid">The release or APK could not be verified. Retry or wait for a corrected release.</string>
+    <string name="app_update_incompatible">The new version requires a newer Android version.</string>
+    <string name="app_update_signature">This APK uses a different signing key and cannot update this installation. Install only releases from the same signing key.</string>
+    <string name="app_update_installer_error">Unable to open the installer. Download the APK again and retry.</string>
+    <string name="app_update_permission">Allow installs from HomeHubWidget, then tap Install update again.</string>
+</resources>

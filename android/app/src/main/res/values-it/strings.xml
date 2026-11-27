@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_name">HomeHub</string>
+    <string name="widget_description">Meteo, calendario e prossima sveglia in un unico widget Material You</string>
+
+    <!-- Widget -->
+    <string name="loading_weather">Caricamento meteo…</string>
+    <string name="weather_no_location">Imposta una posizione per vedere il meteo</string>
+    <string name="weather_error">Meteo non disponibile · tocca per riprovare</string>
+    <string name="updated_at">Aggiornato alle %1$s</string>
+    <string name="max">Max</string>
+    <string name="min">Min</string>
+    <string name="feels_like">Percepita</string>
+    <string name="now">Ora</string>
+    <string name="today">Oggi</string>
+    <string name="tomorrow">Domani</string>
+    <string name="next_hours">Prossime ore</string>
+    <string name="next_days">Prossimi 7 giorni</string>
+    <string name="details">Dettagli meteo</string>
+    <string name="rain">Pioggia</string>
+    <string name="rain_sub">Oggi fino al %1$d%%</string>
+    <string name="humidity">Umidità</string>
+    <string name="wind">Vento</string>
+    <string name="uv">Indice UV</string>
+    <string name="aqi">Qualità aria</string>
+    <string name="sunrise">Alba</string>
+    <string name="sunset">Tramonto</string>
+    <string name="calendar">Calendario</string>
+    <string name="all_day">Tutto il giorno</string>
+    <string name="in_progress">In corso</string>
+    <string name="ends_in">termina tra %1$s</string>
+    <string name="in_time">tra %1$s</string>
+    <string name="no_events">Nessun evento nei prossimi 7 giorni</string>
+    <string name="cal_perm_needed">Consenti l’accesso al calendario per vedere i tuoi eventi</string>
+    <string name="no_title">(Senza titolo)</string>
+    <string name="alarm">Sveglia</string>
+    <string name="no_alarm">Nessuna sveglia</string>
+    <string name="no_alarm_sub">Tocca per impostarne una</string>
+    <string name="dur_minutes">%1$d min</string>
+    <string name="dur_hours">%1$d h</string>
+    <string name="dur_hours_minutes">%1$d h %2$d min</string>
+    <plurals name="dur_days">
+        <item quantity="one">%d giorno</item>
+        <item quantity="many">%d giorni</item>
+        <item quantity="other">%d giorni</item>
+    </plurals>
+    <string-array name="uv_levels">
+        <item>Basso</item>
+        <item>Moderato</item>
+        <item>Alto</item>
+        <item>Molto alto</item>
+        <item>Estremo</item>
+    </string-array>
+    <string-array name="aqi_levels">
+        <item>Buona</item>
+        <item>Discreta</item>
+        <item>Moderata</item>
+        <item>Scadente</item>
+        <item>Molto scadente</item>
+        <item>Pessima</item>
+    </string-array>
+    <string-array name="compass">
+        <item>N</item>
+        <item>NE</item>
+        <item>E</item>
+        <item>SE</item>
+        <item>S</item>
+        <item>SO</item>
+        <item>O</item>
+        <item>NO</item>
+    </string-array>
+
+    <!-- Condizioni meteo (codici WMO) -->
+    <string name="cond_0_day">Soleggiato</string>
+    <string name="cond_0_night">Sereno</string>
+    <string name="cond_1_day">Prevalentemente soleggiato</string>
+    <string name="cond_1_night">Prevalentemente sereno</string>
+    <string name="cond_2">Parzialmente nuvoloso</string>
+    <string name="cond_3">Nuvoloso</string>
+    <string name="cond_45">Nebbia</string>
+    <string name="cond_48">Nebbia con brina</string>
+    <string name="cond_51">Pioviggine leggera</string>
+    <string name="cond_53">Pioviggine</string>
+    <string name="cond_55">Pioviggine intensa</string>
+    <string name="cond_56">Pioviggine gelata</string>
+    <string name="cond_57">Pioviggine gelata intensa</string>
+    <string name="cond_61">Pioggia leggera</string>
+    <string name="cond_63">Pioggia</string>
+    <string name="cond_65">Pioggia forte</string>
+    <string name="cond_66">Pioggia gelata</string>
+    <string name="cond_67">Pioggia gelata forte</string>
+    <string name="cond_71">Neve leggera</string>
+    <string name="cond_73">Neve</string>
+    <string name="cond_75">Neve forte</string>
+    <string name="cond_77">Granelli di neve</string>
+    <string name="cond_80">Rovesci leggeri</string>
+    <string name="cond_81">Rovesci</string>
+    <string name="cond_82">Rovesci violenti</string>
+    <string name="cond_85">Rovesci di neve</string>
+    <string name="cond_86">Forti rovesci di neve</string>
+    <string name="cond_95">Temporale</string>
+    <string name="cond_96">Temporale con grandine</string>
+    <string name="cond_99">Forte temporale con grandine</string>
+
+    <!-- App -->
+    <string name="app_subtitle">Il tuo widget Material You per la schermata Home</string>
+    <string name="add_widget">Aggiungi il widget alla Home</string>
+    <string name="add_widget_manual">Tieni premuto sulla Home, apri Widget e scegli HomeHub</string>
+    <string name="permissions">Permessi</string>
+    <string name="perm_location">Posizione</string>
+    <string name="perm_location_sub">Per il meteo dove ti trovi</string>
+    <string name="perm_bg_location">Posizione ad app chiusa</string>
+    <string name="perm_bg_location_sub">Scegli “Consenti sempre” per aggiornare il meteo mentre ti sposti</string>
+    <string name="perm_calendar">Calendario</string>
+    <string name="perm_calendar_sub">Per mostrare i prossimi eventi</string>
+    <string name="perm_alarm">Sveglie</string>
+    <string name="perm_alarm_sub">Nessun permesso necessario</string>
+    <string name="granted">Concesso</string>
+    <string name="allow">Consenti</string>
+    <string name="open_settings">Impostazioni</string>
+    <string name="weather">Meteo</string>
+    <string name="unit">Unità di temperatura</string>
+    <string name="unit_sub_c">Celsius · vento in km/h</string>
+    <string name="unit_sub_f">Fahrenheit · vento in mph</string>
+    <string name="location">Posizione</string>
+    <string name="loc_gps">GPS</string>
+    <string name="loc_city">Città</string>
+    <string name="loc_locating">Ricerca della posizione…</string>
+    <string name="loc_current">Posizione attuale: %1$s</string>
+    <string name="loc_saved">Ultima posizione nota: %1$s</string>
+    <string name="loc_no_permission">Consenti l’accesso alla posizione per usare il GPS</string>
+    <string name="loc_manual">Città impostata: %1$s</string>
+    <string name="loc_none">Nessuna città impostata</string>
+    <string name="search_city">Cerca una città…</string>
+    <string name="no_results">Nessun risultato</string>
+    <string name="refresh">Aggiornamento meteo</string>
+    <string name="every_30">Ogni 30 minuti · fonte Open-Meteo</string>
+    <string name="last_update">Ultimo aggiornamento %1$s · %2$s</string>
+    <string name="refresh_now">Aggiorna ora</string>
+    <string name="cal_range">Periodo mostrato</string>
+    <string name="next_7">Prossimi 7 giorni</string>
+    <string name="all_day_events">Eventi di tutto il giorno</string>
+    <string name="all_day_sub">Compleanni, festività, ferie…</string>
+    <string name="calendars">Calendari da mostrare</string>
+    <string name="calendars_sub">Tutti i calendari del telefono</string>
+    <string name="calendars_need_perm">Consenti l’accesso al calendario per sceglierli</string>
+    <string name="sections">Sezioni del widget</string>
+    <string name="sections_sub">Usa le frecce per cambiare l’ordine</string>
+    <string name="sec_weather">Meteo attuale</string>
+    <string name="sec_alarm">Prossima sveglia</string>
+    <string name="sec_calendar">Calendario</string>
+    <string name="sec_hourly">Prossime ore</string>
+    <string name="sec_daily">Prossimi 7 giorni</string>
+    <string name="sec_details">Dettagli meteo</string>
+    <string name="move_up">Sposta su</string>
+    <string name="move_down">Sposta giù</string>
+    <string name="about">Informazioni</string>
+    <string name="version">Versione %1$s</string>
+    <string name="credits">Meteo: Open-Meteo · Icone e font: Google</string>
+    <string name="app_updates">Aggiornamenti app</string>
+    <string name="app_update_available">È disponibile la versione %1$s</string>
+    <string name="app_update_auto">Controlla le release GitHub quando apri l’app.</string>
+    <string name="app_update_not_configured">Gli aggiornamenti GitHub non sono configurati per questa build.</string>
+    <string name="app_update_check">Controlla aggiornamenti</string>
+    <string name="app_update_checking">Controllo su GitHub…</string>
+    <string name="app_update_none">Nessun aggiornamento disponibile.</string>
+    <string name="app_update_download">Scarica aggiornamento</string>
+    <string name="app_update_downloading">Download: %1$d%%</string>
+    <string name="app_update_cancel">Annulla download</string>
+    <string name="app_update_verifying">Verifica APK…</string>
+    <string name="app_update_install">Installa aggiornamento</string>
+    <string name="app_update_install_help">Scarica l’APK e conferma l’installazione in Android. Potrebbe essere necessario consentire le installazioni da HomeHubWidget.</string>
+    <string name="app_update_notes">Novità della versione</string>
+    <string name="app_update_network_error">Impossibile controllare o scaricare l’aggiornamento. Verifica connessione, spazio libero e disponibilità di GitHub, poi riprova.</string>
+    <string name="app_update_invalid">La release o l’APK non supera la verifica. Riprova o attendi una release corretta.</string>
+    <string name="app_update_incompatible">La nuova versione richiede una versione più recente di Android.</string>
+    <string name="app_update_signature">L’APK usa una firma diversa e non può aggiornare questa installazione. Installa solo release con la stessa chiave di firma.</string>
+    <string name="app_update_installer_error">Impossibile aprire il programma di installazione. Scarica nuovamente l’APK e riprova.</string>
+    <string name="app_update_permission">Consenti le installazioni da HomeHubWidget, poi tocca di nuovo Installa aggiornamento.</string>
+</resources>
